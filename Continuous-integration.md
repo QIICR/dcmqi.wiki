@@ -3,3 +3,5 @@
 * [code to convert CTest output to xUnit compatible xml](http://www.warp1337.com/sites/www.warp1337.com/files/CTest_Convert.zip)
 
 http://stackoverflow.com/questions/6329215/how-to-get-ctest-results-in-hudson-jenkins
+
+Travis-CI tutorial: https://www.raywenderlich.com/109418/travis-ci-tutorial
