@@ -5,3 +5,9 @@
 http://stackoverflow.com/questions/6329215/how-to-get-ctest-results-in-hudson-jenkins
 
 Travis-CI tutorial: https://www.raywenderlich.com/109418/travis-ci-tutorial
+
+### Coverage
+
+https://coveralls.zendesk.com/hc/en-us/articles/201342799-C-C-
+
+https://github.com/JoakimSoderberg/coveralls-cmake
