@@ -2,14 +2,14 @@ Summary of the elements being communicated as implemented for the Iowa use case 
 
 ```
 {
-  seriesAttributes: {
-    ReaderID: string,
-    SessionID: string,
-    TimePointID: string,
-    SeriesDescription: string,
-    SeriesNumber: string (?!),
-    InstanceNumber: string,
-    BodyPart: string
+  "seriesAttributes": {
+    "ReaderID": <string>,
+    "ClinicalTrialSeriesID": <LO - string>,
+    "ClinicalTrialTimePointID": <LO - string>,
+    "SeriesDescription": <LO - string>,
+    "SeriesNumber": <IS - int>,
+    "InstanceNumber": <IS - int>,
+    "BodyPartExamined": <CS - string>
   },
 
   segmentAttributes: {
