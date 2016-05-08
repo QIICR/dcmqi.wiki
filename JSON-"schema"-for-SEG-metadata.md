@@ -15,14 +15,14 @@ On the high level,it might be nice to use JSON-LD for describing this, to includ
   },
 
   segmentAttributes: {
-    int: {
-      LabelID: integer, # required
-      SegmentedPropertyCategory: code_tuple, # required
-      SegmentedPropertyType: code_tuple, # required
-      SegmentedPropertyTypeModifier: code_tuple, # optional
+    <int>: {
+      LabelID: <int>, # required
+      SegmentedPropertyCategory: <code_tuple>, # required
+      SegmentedPropertyType: <code_tuple>, # required
+      SegmentedPropertyTypeModifier: <code_tuple>, # optional
       SegmentAlgorithmType: {AUTOMATIC,MANUAL,SEMIAUTOMATIC}, # required
-      SegmentAlgorithmName: string, # required if not MANUAL
-      RecommendedDisplayRGBValue: (int,int,int) # optional
+      SegmentAlgorithmName: <string>, # required if not MANUAL
+      RecommendedDisplayRGBValue: (<int>,<int>,<int>) # optional
     }
 }
 ```
