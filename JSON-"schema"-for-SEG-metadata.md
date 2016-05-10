@@ -10,7 +10,7 @@ TODO: investigate the joint use of JSON-LD and JSON Schema!
 ```
 {
   "seriesAttributes": {
-    "ReaderID": <string>,
+    "ReaderID": <PN - string>,
     "ClinicalTrialSeriesID": <LO - string>,
     "ClinicalTrialTimePointID": <LO - string>,
     "SeriesDescription": <LO - string>,
