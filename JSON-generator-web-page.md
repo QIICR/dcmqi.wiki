@@ -14,7 +14,7 @@ You can use your own http server or you can simply install one from Node.js:
 sudo npm install http-server -g
 ```
 
-Run the following commands from dcmqi web directory:
+Run the following commands from `dcmqi/web/app` directory:
 
 ```
 bower install
