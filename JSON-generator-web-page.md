@@ -1,3 +1,5 @@
+Current Version: https://github.com/che85/dcmqi/tree/webinterface
+
 # Prerequisites
 
 In order to be able to run the web page for generating a valid JSON file,
