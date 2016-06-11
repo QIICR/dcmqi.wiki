@@ -11,3 +11,12 @@ Travis-CI tutorial: https://www.raywenderlich.com/109418/travis-ci-tutorial
 https://coveralls.zendesk.com/hc/en-us/articles/201342799-C-C-
 
 https://github.com/JoakimSoderberg/coveralls-cmake
+
+### DICOM testing
+
+Notes from a QIICR meeting discussion:
+* add a mechanism for deterministic generation of UIDs
+* reset UIDs prior to comparison
+* do hash comparison of the objects
+* note that there are binary versions of the dicom3tools for all 3 platforms
+* build-time testing vs testing of the packaged application
